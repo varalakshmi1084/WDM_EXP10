@@ -1,5 +1,5 @@
 ### EX10 [PROJECT] Sentimental Analysis on Any Dataset Using Rapidminer
-### DATE: 
+### DATE: 16-05-2026
 ### AIM: To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer
 ### Description: 
 <div align = "justify">
@@ -27,4 +27,9 @@
 
 ### Output:
 
+<img width="1432" height="660" alt="image" src="https://github.com/user-attachments/assets/8ebb0e6b-3d41-478e-b116-2a2aa20fe7b3" />
+
+<img width="1310" height="747" alt="image" src="https://github.com/user-attachments/assets/1a643abc-88ab-4396-a796-52068de2a782" />
+
 ### Result:
+Thus to create a project for Sentimental Analysis on Any Dataset a Using Rapidminer was executed successfully.
